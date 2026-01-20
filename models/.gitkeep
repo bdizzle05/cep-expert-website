@@ -1,0 +1,5 @@
+# Model Cache Directory
+
+This directory stores downloaded ONNX models for local embedding generation.
+
+Models are cached here to avoid re-downloading on each application start.

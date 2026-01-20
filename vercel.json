@@ -1,0 +1,15 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "app/api/chat/route.ts": {
+      "runtime": "nodejs18.x",
+      "maxDuration": 30
+    }
+  },
+  "build": {
+    "env": {
+      "TRANSFORMERS_CACHE": "/tmp/.cache/transformers"
+    }
+  }
+}
+
